@@ -1,5 +1,9 @@
 # MCP Tool-Poisoning Scanner (Hybrid Rule + LLM-as-judge)
 
+> 📄 **Presented at MCETA26**, the 1st Mini Conference on Emerging Technologies and Their Applications,
+> University of Wollongong in Dubai, 28 November 2026.
+> Authors: Fatima Faiq, Dimah Sabah, Zehra Zarin Firoz, Samaira Alam, Tamar Yibrah.
+
 Detects **obfuscated tool-poisoning** payloads in Model Context Protocol (MCP) tool
 manifests **before an agent loads them**. Prototype artefact for the CSIT305 research
 project *Detecting Obfuscated Tool Poisoning in MCP Servers: A Hybrid Rule-and-LLM Scanner*.
