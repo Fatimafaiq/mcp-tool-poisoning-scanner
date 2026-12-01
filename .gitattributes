@@ -1,0 +1,4 @@
+# Count the project as Python in GitHub's language stats.
+# The standalone demo/report HTML files and the paper's JS build are not core source.
+*.html linguist-vendored
+paper/*.js linguist-vendored
